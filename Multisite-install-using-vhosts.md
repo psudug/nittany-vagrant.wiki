@@ -7,7 +7,7 @@ This will create the appropriate vhosts when vagrant is setting up. Next, you wi
 Example:
 `###Nittany development
 
-# front facing addresses
+##front facing addresses
 192.168.18.55      nittany.psudug.dev
 192.168.18.55      whatever.psudug.dev`
 
