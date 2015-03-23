@@ -5,10 +5,7 @@ Prior to running `vagrant up` for the first time, on your host machine, you will
 This will create the appropriate vhosts when vagrant is setting up. Next, you will need to edit your hosts file on your local machine and point it to the ip of the nittany vagrant vm.
 
 Example:
-`###Nittany development
-
-##front facing addresses
-192.168.18.55      nittany.psudug.dev
+`192.168.18.55      nittany.psudug.dev
 192.168.18.55      whatever.psudug.dev`
 
 Now run `vagrant up`, followed by `vagrant ssh`. The appropriate vhosts config can be found in /etc/httpd/conf.d/domains.conf
