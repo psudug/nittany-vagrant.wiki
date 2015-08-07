@@ -2,15 +2,15 @@ To manually install node and npm we are going to install NVM(Node Version Manage
 
 cd into your home directory
 
-```cd ~/```
+```$ cd ~/```
 
 Install NVM with curl
 
-```curl https://raw.githubusercontent.com/creationix/nvm/v0.25.0/install.sh | bash```
+```$ curl https://raw.githubusercontent.com/creationix/nvm/v0.25.0/install.sh | bash```
 
 Make the `nvm` command available to your session
 
-```source ~/.bashrc```
+```$ source ~/.bashrc```
 
 Install the latest stable release of node.js
 
