@@ -12,6 +12,9 @@ $ sudo chown -R vagrant:vagrant /usr/local
 # Install the latest version of ruby
 $ rvm install ruby
 
+# Make the `rvm` command available to your session
+$ source ~/.bashrc
+
 # Verify that it has been installed
 $ ruby -v
 ```
