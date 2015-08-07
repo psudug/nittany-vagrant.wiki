@@ -14,4 +14,4 @@ Make the `nvm` command available to your session
 
 Install the latest stable release of node.js
 
-```nvm install stable```
+```$ nvm install stable```
