@@ -9,11 +9,11 @@ $ \curl -sSL https://get.rvm.io | bash -s stable
 # Chown the user local directory
 $ sudo chown -R vagrant:vagrant /usr/local
 
-# Install the latest version of ruby
-$ rvm install ruby
-
 # Make the `rvm` command available to your session
 $ source ~/.bashrc
+
+# Install the latest version of ruby
+$ rvm install ruby
 
 # Verify that it has been installed
 $ ruby -v
