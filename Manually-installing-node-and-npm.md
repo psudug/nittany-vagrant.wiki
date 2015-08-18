@@ -12,4 +12,7 @@ $ source ~/.bashrc
 
 # Install the latest stable release of node.js
 $ nvm install stable
+
+# Make installed version of node the default
+$ nvm alias default node
 ```
