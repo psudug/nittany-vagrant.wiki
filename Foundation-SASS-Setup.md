@@ -1,5 +1,5 @@
-DRAFT:
-The steps here are to help you setup for editing SASS (SCSS). These steps are to establish a split development environment between a vagrant instance and a local command line tools.
+#DRAFT:
+_The steps here are to help you setup for editing SASS (SCSS). These steps are to establish a split development environment between a vagrant instance and a local command line tools._
 
 1. _Unison_ sees changes and auto-syncronizes the changes between the local machine and the vagrant box
 1. _SCSS_ changes are written via _Sublime Text_ in the local directory
